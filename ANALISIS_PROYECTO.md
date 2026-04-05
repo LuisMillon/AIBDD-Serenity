@@ -1440,7 +1440,3 @@ xdg-open target/site/serenity/index.html
 | WhenSearchingByKeyword | Test | duckduckgo/ | Tests búsqueda Screenplay | NavigateActions, SearchActions, JUnit 5 |
 
 ---
-
-**Documento Generado**: 04 de Abril de 2026  
-**Versión del Proyecto**: 1.0.0-SNAPSHOT  
-**Stack**: Serenity BDD 4.0.15 + JUnit 5 5.10.0 + Java 16
